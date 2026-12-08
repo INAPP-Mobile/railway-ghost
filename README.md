@@ -2,6 +2,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/new/template/railway-ghost)
 
+![Ghost blog front page](assets/screenshot.jpg)
+
+*Screenshot from the upstream Ghost project.*
+
 > **Canonical code:** `railway-ghost` — deploy URL: https://railway.com/new/template/railway-ghost
 
 ![OG Image](https://raw.githubusercontent.com/INAPP-Mobile/railway-ghost/main/og-image.svg)
